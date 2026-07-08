@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agentic SQL Analytics Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Header -->
+      <header class="app-header">
+        <div class="header-logo">
+          <div class="logo-icon">📊</div>
+          <div>
+            <h1>SQL Analytics</h1>
+            <p>Agentic Database Intelligence</p>
+          </div>
+        </div>
+        <div class="header-status">
+          <span class="status-dot"></span>
+          <span>Agent Connected</span>
+        </div>
+      </header>
+
+      <!-- Main Layout -->
+      <main class="app-container">
+        <!-- Sidebar / Features & Presets -->
+        <aside class="sidebar">
+          <h2>Suggested Queries</h2>
+          <div class="presets-list">
+            <button class="preset-btn" data-query="What is our total revenue for 2026?">
+              💰 Total Revenue 2026
+            </button>
+            <button class="preset-btn" data-query="Which campaign brought the most leads?">
+              📣 Top Campaigns
+            </button>
+            <button class="preset-btn" data-query="Show me the leads breakdown by source.">
+              📈 Leads by Source
+            </button>
+            <button class="preset-btn" data-query="Show me appointments outcome summary.">
+              🤝 Appointment Outcomes
+            </button>
+          </div>
+          
+          <div class="info-card">
+            <h3>Schema Insights</h3>
+            <p>The AI Agent automatically resolves tables like <code>leads</code>, <code>appointments</code>, <code>invoices</code>, and <code>payments</code> to construct accurate queries.</p>
+          </div>
+        </aside>
+
+        <!-- Chat Area -->
+        <section class="chat-section">
+          <div class="chat-history" id="chat-history">
+            <div class="message system-message">
+              <div class="message-bubble">
+                Hello! I am your agentic business analytics assistant. Ask me questions about leads, appointments, revenue, or marketing spends, and I'll pull the exact figures directly from the database.
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-input-area">
+            <form id="chat-form">
+              <input 
+                type="text" 
+                id="query-input" 
+                placeholder="Ask a question (e.g., 'What is the top lead source?')" 
+                required 
+                autocomplete="off"
+              />
+              <button type="submit" id="send-btn">Ask Agent</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
